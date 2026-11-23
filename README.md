@@ -12,7 +12,7 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
 | Phishing Email Analysis and Prevention | [Phishing Email Analysis & Threat Assessment](https://github.com/Harisankar-01/Phishing-Email-Analysis-And-Threat-Assessment) |
 | Vulnerability Identification and Management | [Vulnerability Identification & Management](https://github.com/Harisankar-01/Vulnerability-Identification-And-Management) |
 | Network Segmentation, Security Hardening & Attack Prevention | [Network Security Hardening Lab](https://github.com/Harisankar-01/Network-Security-Hardening-Lab) |
-| Network Forensics and PCAP-Based Investigation | [Network Forensics — PCAP Analysis Lab](https://github.com/Harisankar-01/network-forensics-pcap-analysis) |
+| Network Forensics and PCAP-Based Investigation | [Network Forensics — PCAP Analysis Lab](https://github.com/Harisankar-01/Network-Forensics-PCAP-Analysis-Lab) |
 
 ## Tools
 
@@ -58,6 +58,7 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
 - Phishing Email Analysis and Threat Assessment <a href="https://github.com/Harisankar-01/Phishing-Email-Analysis-And-Threat-Assessment">VIEW</a>
 - CIS Benchmark Compliance Assessment windows server 2022 <a href="https://github.com/Harisankar-01/CIS-Benchmark-Compliance-Assessment-Windows-Server-2022">VIEW</a>
 - Network Security Hardening <a href="https://github.com/Harisankar-01/Network-Security-Hardening-Lab">VIEW</a>
+- Real World Malware Traffic Analysis <a href="https://github.com/Harisankar-01/Network-Forensics-PCAP-Analysis-Lab">VIEW</a>
 <hr>
 <div>
 <a href="https://www.linkedin.com/in/hari-sankar-71b175408"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;
