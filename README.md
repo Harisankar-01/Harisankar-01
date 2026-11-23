@@ -5,14 +5,14 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
 
 # SKILLS
  
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://github.com/Harisankar-01/SOC-Lab-Enterprise-Monitoring">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://github.com/Harisankar-01/Network-Security-Hardening-Lab">Detection Lab</a>|
-| Phishing Email Analysis and prevention         | <a href="https://github.com/Harisankar-01/Phishing-Email-Analysis-And-Threat-Assessment">Detection Lab</a>|
-| Vulnerability Identification And Management |<a href="https://github.com/Harisankar-01/Vulnerability-Identification-And-Management">Detection Lab</a>|
-| Network segmentation,security hardening and attack prevention           | <a href="https://github.com/Harisankar-01/Network-Security-Hardening-Lab">SOC Automation Lab</a>|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+| Skill | Associated Project |
+|---|---|
+| SIEM Implementation and Log Analysis | [SOC Lab — Enterprise Monitoring](https://github.com/Harisankar-01/SOC-Lab-Enterprise-Monitoring) |
+| Network Traffic Monitoring and Attack Detection | [Network Security Hardening Lab](https://github.com/Harisankar-01/Network-Security-Hardening-Lab) |
+| Phishing Email Analysis and Prevention | [Phishing Email Analysis & Threat Assessment](https://github.com/Harisankar-01/Phishing-Email-Analysis-And-Threat-Assessment) |
+| Vulnerability Identification and Management | [Vulnerability Identification & Management](https://github.com/Harisankar-01/Vulnerability-Identification-And-Management) |
+| Network Segmentation, Security Hardening & Attack Prevention | [Network Security Hardening Lab](https://github.com/Harisankar-01/Network-Security-Hardening-Lab) |
+| Network Forensics and PCAP-Based Investigation | [Network Forensics — PCAP Analysis Lab](https://github.com/Harisankar-01/network-forensics-pcap-analysis) |
 
 ## Tools
 
