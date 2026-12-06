@@ -59,6 +59,7 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
 - CIS Benchmark Compliance Assessment windows server 2022 <a href="https://github.com/Harisankar-01/CIS-Benchmark-Compliance-Assessment-Windows-Server-2022">VIEW</a>
 - Network Security Hardening <a href="https://github.com/Harisankar-01/Network-Security-Hardening-Lab">VIEW</a>
 - Real World Malware Traffic Analysis <a href="https://github.com/Harisankar-01/Network-Forensics-PCAP-Analysis-Lab">VIEW</a>
+- Dashboard Creation & Log Analysis on Splunk Enterprise Using Cloudflare http Log <a href="https://github.com/Harisankar-01/Cloudflare-WAF-Log-Monitoring-Analysis-Dashboard-Using-Splunk">VIEW</a>
 <hr>
 <div>
 <a href="https://www.linkedin.com/in/hari-sankar-71b175408"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;
