@@ -13,6 +13,7 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
 | Vulnerability Identification and Management | [Vulnerability Identification & Management](https://github.com/Harisankar-01/Vulnerability-Identification-And-Management) |
 | Network Segmentation, Security Hardening & Attack Prevention | [Network Security Hardening Lab](https://github.com/Harisankar-01/Network-Security-Hardening-Lab) |
 | Network Forensics and PCAP-Based Investigation | [Network Forensics — PCAP Analysis Lab](https://github.com/Harisankar-01/Network-Forensics-PCAP-Analysis-Lab) |
+|Splunk Enterprise & SPL |[Log Analysis & Dashboard Creation — Splunk Enterprise Lab](https://github.com/Harisankar-01/Cloudflare-WAF-Log-Monitoring-Analysis-Dashboard-Using-Splunk) |
 
 ## Tools
 
