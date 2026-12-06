@@ -7,7 +7,7 @@ My curiosity towards technology has led me to develop a passion for cybersecurit
  
 | Skill | Associated Project |
 |---|---|
-| SIEM Implementation and Log Analysis | [SOC Lab — Enterprise Monitoring](https://github.com/Harisankar-01/SOC-Lab-Enterprise-Monitoring) |
+| SIEM Implementation and Log Analysis | [SOC Lab — Enterprise Monitoring Using WAZUH SIEM](https://github.com/Harisankar-01/SOC-Lab-Enterprise-Monitoring) |
 | Network Traffic Monitoring and Attack Detection | [Network Security Hardening Lab](https://github.com/Harisankar-01/Network-Security-Hardening-Lab) |
 | Phishing Email Analysis and Prevention | [Phishing Email Analysis & Threat Assessment](https://github.com/Harisankar-01/Phishing-Email-Analysis-And-Threat-Assessment) |
 | Vulnerability Identification and Management | [Vulnerability Identification & Management](https://github.com/Harisankar-01/Vulnerability-Identification-And-Management) |
